@@ -1,0 +1,16 @@
+hypercore-release (11.40.5)
+  core.unreplicate is a function: false
+  replicator.detachFrom(mux), the internal unpair
+    X stopped on the stream:  false   (remote length 2, remote peers 1)
+    Y still replicates:       true
+    stream still open:        true
+hypercore-fix (11.40.5)
+  core.unreplicate is a function: true
+  replicator.detachFrom(mux), the internal unpair
+    X stopped on the stream:  false   (remote length 2, remote peers 1)
+    Y still replicates:       true
+    stream still open:        true
+  core.unreplicate(stream)
+    X stopped on the stream:  true   (remote length 1, remote peers 0)
+    Y still replicates:       true
+    stream still open:        true

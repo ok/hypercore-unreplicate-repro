@@ -1,0 +1,16 @@
+{
+  "name": "hypercore-unreplicate-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stopping one core on a shared replication stream: hypercore release versus a proposed core.unreplicate(stream)",
+  "license": "MIT",
+  "scripts": {
+    "release": "node repro.js hypercore-release",
+    "fix": "node repro.js hypercore-fix",
+    "all": "npm run -s release && npm run -s fix"
+  },
+  "dependencies": {
+    "hypercore-fix": "github:ok/hypercore#3811edd2dd663a64da9d83c77d489c944936a17f",
+    "hypercore-release": "npm:hypercore@11.40.5"
+  }
+}
