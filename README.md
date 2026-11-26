@@ -23,7 +23,7 @@ npm run fix       # the branch, pinned to commit 3811edd
 
 ## Output
 
-Node 22, macOS. The same text is in `output.txt`.
+Node 24, macOS. The same text is in `output.txt`.
 
 ```
 hypercore-release (11.40.5)
